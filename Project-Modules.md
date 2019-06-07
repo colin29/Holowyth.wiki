@@ -1,5 +1,3 @@
-For better understanding of the codebase.
-
 ### Game modules:
 1. Pathfinding
 2. Collision detecton
