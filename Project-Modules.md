@@ -14,4 +14,4 @@
 
 ### Other Modules
 1. Map editor
-2. DebugStore (utility to allow display of debug values)
+2. DebugStore (utility to conveniently display debug values on ui)
