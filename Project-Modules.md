@@ -1,6 +1,6 @@
 ### Game modules:
 1. Pathfinding
-2. Collision detecton
+2. Collision detection
 3. Unit
     1. unit (handles ordering logic and contains other sub-components)
     2. unit-motion
