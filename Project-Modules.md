@@ -1,4 +1,5 @@
 ### Game modules:
+GameScreen (ties things together and runs the game)
 1. Pathfinding
 2. Collision detection
 3. Unit
@@ -9,7 +10,8 @@
 5. Controls
 6. Skills and effects
 7. Rendering
-8. Graphical effects
+8. Graphical effects (gfx)
+9. Visual Novel (handles displaying visual novel style dialogue)
 
 ### Other Modules
 1. Map editor
