@@ -11,7 +11,7 @@ GameScreen (ties things together and runs the game)
 6. Skills and effects
 7. Rendering
 8. Graphical effects (gfx)
-9. Visual Novel (handles displaying visual novel style dialogue)
+9. Visual Novel (vn) (handles displaying visual novel style dialogue)
 
 ### Other Modules
 1. Map editor
